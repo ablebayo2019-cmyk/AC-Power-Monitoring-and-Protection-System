@@ -50,11 +50,11 @@ Project Images
 
 Completed System
 
-"Completed System" (Images/Completed_System.jpg)
+"Completed System" (Images/Completed_System.jpg.png)
 
 Internal Wiring
 
-"Internal Wiring" (Images/Internal_Wiring.jpg)
+"Internal Wiring" (Images/Internal_Wiring.jpg.jpg)
 
 Source Code
 
