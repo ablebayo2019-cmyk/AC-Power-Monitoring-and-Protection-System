@@ -50,12 +50,10 @@ Project Images
 
 Completed System
 
-"Completed System" (Images/Completed_System.jpg.png)
-
+![Completed System](Images/Completed_System.jpg.png)
 Internal Wiring
 
-"Internal Wiring" (Images/Internal_Wiring.jpg.jpg)
-
+![Internal Wiring](Images/Internal_Wiring.jpg.jpg)
 Source Code
 
 The Arduino source code is available in the "Code" folder.
